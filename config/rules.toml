@@ -93,6 +93,6 @@ low_cloud_blocks = 0.9
 mid_cloud_blocks = 0.6
 high_cloud_blocks = 0.25
 # AUSRASP's sunshine figure leaves out the cumulus cloud it forecasts in the thermals (its "BL cloud cover").
-# Shade from it is taken off the sunshine: sun x (1 - cumulus_shade x cover). 0.6 means a sky fully covered
-# by cumulus stops 60% of the sun that got that far.
-cumulus_shade = 0.6
+# Shade from it is taken off the sunshine: sun x (1 - cumulus_shade x cover). 0.3 means a sky fully covered
+# by cumulus stops 30% of the sun that got that far.
+cumulus_shade = 0.3

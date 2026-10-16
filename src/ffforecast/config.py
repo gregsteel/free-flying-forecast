@@ -121,7 +121,7 @@ class Rules:
     cloud_low_blocks: float = 0.9
     cloud_mid_blocks: float = 0.6
     cloud_high_blocks: float = 0.25
-    cumulus_shade: float = 0.6
+    cumulus_shade: float = 0.3
 
 
 def _read(path: Path) -> dict[str, Any]:

@@ -575,4 +575,4 @@ def test_cumulus_cover_is_stored_and_shades_the_sun(site, cfg, tmp_path, world, 
         datetime(2026, 10, 4, 15, tzinfo=UTC), Wind(350, 8), Wind(10, 10), 1500, 300, 16, 785, rules,
         launch=Wind(350, 9), thermal=t,
     )  # fmt: skip
-    assert b.sun_pct == round(98 * (1 - rules.cumulus_shade * 0.8))  # 51%: mostly shaded
+    assert b.sun_pct == round(98 * (1 - rules.cumulus_shade * 0.8))  # 74%: only a little shaded
