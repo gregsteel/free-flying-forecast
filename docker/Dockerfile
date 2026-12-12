@@ -1,5 +1,5 @@
-# Free Flying Forecast: WRF + WPS (built from source) and the Python pipeline, for Linux arm64.
-# UNVERIFIED: written without a Docker daemon available. Build and fix on the iMac (task T012).
+# Free Flying Forecast: WRF + WPS (built from source) and the Python pipeline, for Linux amd64.
+# UNVERIFIED: written without a Docker daemon available, and never built (task T012).
 FROM ubuntu:24.04 AS wrf-build
 
 ARG WRF_VERSION=4.6.1

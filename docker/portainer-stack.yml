@@ -1,5 +1,5 @@
 # Portainer stack: Stacks > Add stack > Web editor, paste this in.
-# The image is built by .github/workflows/docker.yml (arm64). If the GitHub package is private, add
+# The image is built by .github/workflows/docker.yml (amd64). If the GitHub package is private, add
 # ghcr.io under Portainer's Registries (a GitHub token with read:packages); a public one needs nothing.
 # Replace <username> and <email> with your GitHub username and your email.
 services:
@@ -14,10 +14,9 @@ services:
       FFFORECAST_CONTACT: <email>
       # FFFORECAST_RUN_TIMES: "05:30 15:30"
     volumes:
-      # The private deploy key on the Docker host: change the left-hand path. With Colima or Docker
-      # Desktop on a Mac, keep it under your home directory (the VM does not see /opt); a path the
-      # VM cannot see becomes an empty directory and the scheduler stops.
-      - /Users/<username>/ffforecast/deploy_key:/run/deploy_key:ro
+      # The private deploy key on the Docker host: change the left-hand path. The file must exist before
+      # the stack starts: Docker makes a missing one an empty directory and the scheduler stops.
+      - /home/<username>/ffforecast/deploy_key:/run/deploy_key:ro
       - cache:/app/cache
       - state:/app/state
       - out:/app/out

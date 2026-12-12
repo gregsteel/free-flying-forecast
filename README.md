@@ -60,12 +60,24 @@ address. It reads the owner and repository from `FFFORECAST_PROJECT` or the `ori
 ## Using a Docker image and Portainer
 
 `.github/workflows/docker.yml` runs the tests, then builds `docker/Dockerfile.gfs` (GFS-only, no WRF) for
-arm64 (on GitHub's native arm64 runners) and pushes it to `ghcr.io/<username>/free-flying-forecast` (`latest` on main, plus a
+amd64 and pushes it to `ghcr.io/<username>/free-flying-forecast` (`latest` on main, plus a
 `sha-` tag). The container runs `docker/gfs-scheduler.sh`: a forecast run at start-up and at 05:30 and
 15:30 Melbourne time (`FFFORECAST_RUN_TIMES`), and `poll --if-due` every 5 minutes. Paste
 `docker/portainer-stack.yml` into a Portainer stack, set `FFFORECAST_PUBLISH_REMOTE`, `FFFORECAST_PROJECT` (the repository URL, for the page's "fork the project" link) and `FFFORECAST_CONTACT` (your email, sent to AUSRASP in the user agent), and provide the
 deploy key by bind-mounting the key file. Keep `cache`, `state`, `out` and
 `work` on volumes.
+
+### On an Ubuntu laptop
+
+Install Docker Engine and Portainer, and put the deploy key at the path named in the stack file. A
+laptop must not sleep, or runs and polls are missed. Keep it on mains power and turn sleep off:
+
+```bash
+sudo systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target
+```
+
+To stop closing the lid from doing anything, set `HandleLidSwitch=ignore` and
+`HandleLidSwitchExternalPower=ignore` in `/etc/systemd/logind.conf`, then reboot.
 
 ## Forecast history
 
