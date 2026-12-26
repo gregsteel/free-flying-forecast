@@ -1,0 +1,1651 @@
+{
+  "site": "mystic",
+  "model": "NOAA GFS 0.25 degree (no regional model)",
+  "cycle": "2026-12-26T00Z",
+  "generated_at": "2026-12-26T22:50:16+11:00",
+  "rules_version": 3,
+  "blocks": [
+    {
+      "start": "2026-12-27T10:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 333,
+        "kph": 6
+      },
+      "wind_aloft": {
+        "dir_deg": 332,
+        "kph": 10
+      },
+      "shear": "light",
+      "thermal_height_m": 1393,
+      "thermal_quality_pct": 90,
+      "updraft_ms": 2.0,
+      "temp_ground_c": 20,
+      "temp_air_c": 14.5,
+      "verdict_pg": "ok",
+      "verdict_hg": "ok",
+      "reasons": [
+        "Wind 9 kph is in the green band.",
+        "Wind from the NNW is inside the green sector.",
+        "Some cloud shading (62% of the possible sun): thermals are a little weaker.",
+        "Decent thermals and no problems."
+      ],
+      "reasons_hg": [
+        "Wind 9 kph is in the green band.",
+        "Wind from the NNW is inside the green sector.",
+        "Some cloud shading (62% of the possible sun): thermals are a little weaker.",
+        "Decent thermals and no problems."
+      ],
+      "rain_mm_h": 0.02,
+      "cape_j_kg": 27,
+      "gust_kph": 8,
+      "wind_launch": {
+        "dir_deg": 334,
+        "kph": 9
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-26T00:00:00Z",
+      "gust_launch_kph": 13,
+      "gust_aloft_kph": 12,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 62,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-27T11:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 332,
+        "kph": 7
+      },
+      "wind_aloft": {
+        "dir_deg": 321,
+        "kph": 10
+      },
+      "shear": "light",
+      "thermal_height_m": 1572,
+      "thermal_quality_pct": 50,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 22,
+      "temp_air_c": 14.1,
+      "verdict_pg": "ok",
+      "verdict_hg": "ok",
+      "reasons": [
+        "Wind 10 kph is in the green band.",
+        "Wind from the NNW is inside the green sector.",
+        "Cloud shading: only 34% of the possible sun reaches the ground, so thermals are weaker and less reliable.",
+        "Decent thermals and no problems."
+      ],
+      "reasons_hg": [
+        "Wind 10 kph is in the green band.",
+        "Wind from the NNW is inside the green sector.",
+        "Cloud shading: only 34% of the possible sun reaches the ground, so thermals are weaker and less reliable.",
+        "Decent thermals and no problems."
+      ],
+      "rain_mm_h": 0.04,
+      "cape_j_kg": 65,
+      "gust_kph": 8,
+      "wind_launch": {
+        "dir_deg": 330,
+        "kph": 10
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-26T00:00:00Z",
+      "gust_launch_kph": 15,
+      "gust_aloft_kph": 12,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 34,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-27T12:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 334,
+        "kph": 9
+      },
+      "wind_aloft": {
+        "dir_deg": 321,
+        "kph": 12
+      },
+      "shear": "light",
+      "thermal_height_m": 1655,
+      "thermal_quality_pct": 10,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 21,
+      "temp_air_c": 12.9,
+      "verdict_pg": "poor",
+      "verdict_hg": "poor",
+      "reasons": [
+        "Wind 13 kph is in the green band.",
+        "Wind from the NNW is inside the green sector.",
+        "Cloud shading: only 10% of the possible sun reaches the ground, so thermals are weaker and less reliable.",
+        "Thermals are weak or low (10% quality, 1655 m)."
+      ],
+      "reasons_hg": [
+        "Wind 13 kph is in the green band.",
+        "Wind from the NNW is inside the green sector.",
+        "Cloud shading: only 10% of the possible sun reaches the ground, so thermals are weaker and less reliable.",
+        "Thermals are weak or low (10% quality, 1655 m)."
+      ],
+      "rain_mm_h": 0.03,
+      "cape_j_kg": 52,
+      "gust_kph": 9,
+      "wind_launch": {
+        "dir_deg": 330,
+        "kph": 13
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-26T00:00:00Z",
+      "gust_launch_kph": 20,
+      "gust_aloft_kph": 15,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 10,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-27T13:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 337,
+        "kph": 7
+      },
+      "wind_aloft": {
+        "dir_deg": 323,
+        "kph": 14
+      },
+      "shear": "light",
+      "thermal_height_m": 1719,
+      "thermal_quality_pct": 20,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 19,
+      "temp_air_c": 10.4,
+      "verdict_pg": "poor",
+      "verdict_hg": "poor",
+      "reasons": [
+        "Wind 13 kph is in the green band.",
+        "Wind from the NNW is inside the green sector.",
+        "Cloud shading: only 14% of the possible sun reaches the ground, so thermals are weaker and less reliable.",
+        "Thermals are weak or low (20% quality, 1719 m)."
+      ],
+      "reasons_hg": [
+        "Wind 13 kph is in the green band.",
+        "Wind from the NNW is inside the green sector.",
+        "Cloud shading: only 14% of the possible sun reaches the ground, so thermals are weaker and less reliable.",
+        "Thermals are weak or low (20% quality, 1719 m)."
+      ],
+      "rain_mm_h": 0.01,
+      "cape_j_kg": 34,
+      "gust_kph": 10,
+      "wind_launch": {
+        "dir_deg": 333,
+        "kph": 13
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-26T00:00:00Z",
+      "gust_launch_kph": 19,
+      "gust_aloft_kph": 17,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 14,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-27T14:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 318,
+        "kph": 5
+      },
+      "wind_aloft": {
+        "dir_deg": 311,
+        "kph": 11
+      },
+      "shear": "light",
+      "thermal_height_m": 1841,
+      "thermal_quality_pct": 20,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 20,
+      "temp_air_c": 9.4,
+      "verdict_pg": "poor",
+      "verdict_hg": "poor",
+      "reasons": [
+        "Wind 9 kph is in the green band.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Cloud shading: only 11% of the possible sun reaches the ground, so thermals are weaker and less reliable.",
+        "Thermals are weak or low (20% quality, 1841 m)."
+      ],
+      "reasons_hg": [
+        "Wind 9 kph is in the green band.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Cloud shading: only 11% of the possible sun reaches the ground, so thermals are weaker and less reliable.",
+        "Thermals are weak or low (20% quality, 1841 m)."
+      ],
+      "rain_mm_h": 0.02,
+      "cape_j_kg": 15,
+      "gust_kph": 9,
+      "wind_launch": {
+        "dir_deg": 316,
+        "kph": 9
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-26T00:00:00Z",
+      "gust_launch_kph": 13,
+      "gust_aloft_kph": 14,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 11,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-27T15:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 4,
+        "kph": 2
+      },
+      "wind_aloft": {
+        "dir_deg": 298,
+        "kph": 10
+      },
+      "shear": "moderate",
+      "thermal_height_m": 1930,
+      "thermal_quality_pct": 90,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 20,
+      "temp_air_c": 8.6,
+      "verdict_pg": "good",
+      "verdict_hg": "good",
+      "reasons": [
+        "Wind 4 kph is in the green band.",
+        "Wind from the NNW is inside the green sector.",
+        "Some cloud shading (65% of the possible sun): thermals are a little weaker.",
+        "Good, workable thermals and no problems: a time to go flying."
+      ],
+      "reasons_hg": [
+        "Wind 4 kph is in the green band.",
+        "Wind from the NNW is inside the green sector.",
+        "Some cloud shading (65% of the possible sun): thermals are a little weaker.",
+        "Good, workable thermals and no problems: a time to go flying."
+      ],
+      "rain_mm_h": 0.01,
+      "cape_j_kg": 4,
+      "gust_kph": 6,
+      "wind_launch": {
+        "dir_deg": 344,
+        "kph": 4
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-26T00:00:00Z",
+      "gust_launch_kph": 7,
+      "gust_aloft_kph": 12,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 65,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-27T16:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 19,
+        "kph": 3
+      },
+      "wind_aloft": {
+        "dir_deg": 294,
+        "kph": 9
+      },
+      "shear": "moderate",
+      "thermal_height_m": 2072,
+      "thermal_quality_pct": 90,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 24,
+      "temp_air_c": 11.1,
+      "verdict_pg": "good",
+      "verdict_hg": "good",
+      "reasons": [
+        "Wind 3 kph is in the green band.",
+        "Wind from the N is inside the green sector.",
+        "Some cloud shading (64% of the possible sun): thermals are a little weaker.",
+        "Good, workable thermals and no problems: a time to go flying."
+      ],
+      "reasons_hg": [
+        "Wind 3 kph is in the green band.",
+        "Wind from the N is inside the green sector.",
+        "Some cloud shading (64% of the possible sun): thermals are a little weaker.",
+        "Good, workable thermals and no problems: a time to go flying."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 48,
+      "gust_kph": 9,
+      "wind_launch": {
+        "dir_deg": 350,
+        "kph": 3
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-26T00:00:00Z",
+      "gust_launch_kph": 9,
+      "gust_aloft_kph": 12,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 64,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-27T17:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 325,
+        "kph": 5
+      },
+      "wind_aloft": {
+        "dir_deg": 300,
+        "kph": 13
+      },
+      "shear": "moderate",
+      "thermal_height_m": 2056,
+      "thermal_quality_pct": 30,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 24,
+      "temp_air_c": 11.4,
+      "verdict_pg": "poor",
+      "verdict_hg": "poor",
+      "reasons": [
+        "Wind 8 kph is in the green band.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Cloud shading: only 21% of the possible sun reaches the ground, so thermals are weaker and less reliable.",
+        "Thermals are weak or low (30% quality, 2056 m)."
+      ],
+      "reasons_hg": [
+        "Wind 8 kph is in the green band.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Cloud shading: only 21% of the possible sun reaches the ground, so thermals are weaker and less reliable.",
+        "Thermals are weak or low (30% quality, 2056 m)."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 64,
+      "gust_kph": 12,
+      "wind_launch": {
+        "dir_deg": 317,
+        "kph": 8
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-26T00:00:00Z",
+      "gust_launch_kph": 12,
+      "gust_aloft_kph": 16,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 21,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-27T18:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 349,
+        "kph": 4
+      },
+      "wind_aloft": {
+        "dir_deg": 308,
+        "kph": 11
+      },
+      "shear": "moderate",
+      "thermal_height_m": 2009,
+      "thermal_quality_pct": 100,
+      "updraft_ms": 2.0,
+      "temp_ground_c": 22,
+      "temp_air_c": 10.0,
+      "verdict_pg": "ok",
+      "verdict_hg": "ok",
+      "reasons": [
+        "Wind 8 kph is in the green band.",
+        "Wind from the NNW is inside the green sector.",
+        "Decent thermals and no problems."
+      ],
+      "reasons_hg": [
+        "Wind 8 kph is in the green band.",
+        "Wind from the NNW is inside the green sector.",
+        "Decent thermals and no problems."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 90,
+      "gust_kph": 9,
+      "wind_launch": {
+        "dir_deg": 340,
+        "kph": 8
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-26T00:00:00Z",
+      "gust_launch_kph": 12,
+      "gust_aloft_kph": 14,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 94,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-28T10:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 329,
+        "kph": 5
+      },
+      "wind_aloft": {
+        "dir_deg": 299,
+        "kph": 9
+      },
+      "shear": "light",
+      "thermal_height_m": 1335,
+      "thermal_quality_pct": 100,
+      "updraft_ms": 2.0,
+      "temp_ground_c": 25,
+      "temp_air_c": 20.1,
+      "verdict_pg": "ok",
+      "verdict_hg": "ok",
+      "reasons": [
+        "Wind 6 kph is in the green band.",
+        "Wind from the NW is inside the green sector.",
+        "Decent thermals and no problems."
+      ],
+      "reasons_hg": [
+        "Wind 6 kph is in the green band.",
+        "Wind from the NW is inside the green sector.",
+        "Decent thermals and no problems."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 0,
+      "gust_kph": 8,
+      "wind_launch": {
+        "dir_deg": 325,
+        "kph": 6
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-26T00:00:00Z",
+      "gust_launch_kph": 9,
+      "gust_aloft_kph": 11,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 100,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-28T11:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 318,
+        "kph": 6
+      },
+      "wind_aloft": {
+        "dir_deg": 285,
+        "kph": 9
+      },
+      "shear": "light",
+      "thermal_height_m": 1741,
+      "thermal_quality_pct": 100,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 27,
+      "temp_air_c": 17.7,
+      "verdict_pg": "good",
+      "verdict_hg": "good",
+      "reasons": [
+        "Wind 7 kph is in the green band.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Good, workable thermals and no problems: a time to go flying."
+      ],
+      "reasons_hg": [
+        "Wind 7 kph is in the green band.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Good, workable thermals and no problems: a time to go flying."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 0,
+      "gust_kph": 10,
+      "wind_launch": {
+        "dir_deg": 311,
+        "kph": 7
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-26T00:00:00Z",
+      "gust_launch_kph": 10,
+      "gust_aloft_kph": 11,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 100,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-28T12:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 311,
+        "kph": 6
+      },
+      "wind_aloft": {
+        "dir_deg": 280,
+        "kph": 10
+      },
+      "shear": "light",
+      "thermal_height_m": 2079,
+      "thermal_quality_pct": 100,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 28,
+      "temp_air_c": 15.9,
+      "verdict_pg": "good",
+      "verdict_hg": "good",
+      "reasons": [
+        "Wind 8 kph is in the green band.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Good, workable thermals and no problems: a time to go flying."
+      ],
+      "reasons_hg": [
+        "Wind 8 kph is in the green band.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Good, workable thermals and no problems: a time to go flying."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 6,
+      "gust_kph": 9,
+      "wind_launch": {
+        "dir_deg": 304,
+        "kph": 8
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-26T00:00:00Z",
+      "gust_launch_kph": 12,
+      "gust_aloft_kph": 13,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 100,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-28T13:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 313,
+        "kph": 6
+      },
+      "wind_aloft": {
+        "dir_deg": 287,
+        "kph": 9
+      },
+      "shear": "light",
+      "thermal_height_m": 2259,
+      "thermal_quality_pct": 100,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 30,
+      "temp_air_c": 15.3,
+      "verdict_pg": "good",
+      "verdict_hg": "good",
+      "reasons": [
+        "Wind 8 kph is in the green band.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Good, workable thermals and no problems: a time to go flying."
+      ],
+      "reasons_hg": [
+        "Wind 8 kph is in the green band.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Good, workable thermals and no problems: a time to go flying."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 10,
+      "gust_kph": 7,
+      "wind_launch": {
+        "dir_deg": 306,
+        "kph": 8
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-26T00:00:00Z",
+      "gust_launch_kph": 12,
+      "gust_aloft_kph": 12,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 100,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-28T14:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 312,
+        "kph": 7
+      },
+      "wind_aloft": {
+        "dir_deg": 294,
+        "kph": 9
+      },
+      "shear": "light",
+      "thermal_height_m": 2327,
+      "thermal_quality_pct": 100,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 30,
+      "temp_air_c": 15.4,
+      "verdict_pg": "good",
+      "verdict_hg": "good",
+      "reasons": [
+        "Wind 8 kph is in the green band.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Good, workable thermals and no problems: a time to go flying."
+      ],
+      "reasons_hg": [
+        "Wind 8 kph is in the green band.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Good, workable thermals and no problems: a time to go flying."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 15,
+      "gust_kph": 7,
+      "wind_launch": {
+        "dir_deg": 307,
+        "kph": 8
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-26T00:00:00Z",
+      "gust_launch_kph": 13,
+      "gust_aloft_kph": 12,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 100,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-28T15:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 316,
+        "kph": 7
+      },
+      "wind_aloft": {
+        "dir_deg": 302,
+        "kph": 9
+      },
+      "shear": "light",
+      "thermal_height_m": 2344,
+      "thermal_quality_pct": 100,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 31,
+      "temp_air_c": 15.7,
+      "verdict_pg": "good",
+      "verdict_hg": "good",
+      "reasons": [
+        "Wind 9 kph is in the green band.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Good, workable thermals and no problems: a time to go flying."
+      ],
+      "reasons_hg": [
+        "Wind 9 kph is in the green band.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Good, workable thermals and no problems: a time to go flying."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 15,
+      "gust_kph": 7,
+      "wind_launch": {
+        "dir_deg": 311,
+        "kph": 9
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-26T00:00:00Z",
+      "gust_launch_kph": 14,
+      "gust_aloft_kph": 12,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 98,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-28T16:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 323,
+        "kph": 7
+      },
+      "wind_aloft": {
+        "dir_deg": 318,
+        "kph": 9
+      },
+      "shear": "light",
+      "thermal_height_m": 2271,
+      "thermal_quality_pct": 100,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 31,
+      "temp_air_c": 16.4,
+      "verdict_pg": "good",
+      "verdict_hg": "good",
+      "reasons": [
+        "Wind 10 kph is in the green band.",
+        "Wind from the NW is inside the green sector.",
+        "Good, workable thermals and no problems: a time to go flying."
+      ],
+      "reasons_hg": [
+        "Wind 10 kph is in the green band.",
+        "Wind from the NW is inside the green sector.",
+        "Good, workable thermals and no problems: a time to go flying."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 9,
+      "gust_kph": 5,
+      "wind_launch": {
+        "dir_deg": 321,
+        "kph": 10
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-26T00:00:00Z",
+      "gust_launch_kph": 14,
+      "gust_aloft_kph": 11,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 99,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-28T17:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 318,
+        "kph": 7
+      },
+      "wind_aloft": {
+        "dir_deg": 314,
+        "kph": 10
+      },
+      "shear": "light",
+      "thermal_height_m": 2153,
+      "thermal_quality_pct": 100,
+      "updraft_ms": 2.0,
+      "temp_ground_c": 30,
+      "temp_air_c": 17.2,
+      "verdict_pg": "ok",
+      "verdict_hg": "ok",
+      "reasons": [
+        "Wind 10 kph is in the green band.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Decent thermals and no problems."
+      ],
+      "reasons_hg": [
+        "Wind 10 kph is in the green band.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Decent thermals and no problems."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 7,
+      "gust_kph": 5,
+      "wind_launch": {
+        "dir_deg": 316,
+        "kph": 10
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-26T00:00:00Z",
+      "gust_launch_kph": 15,
+      "gust_aloft_kph": 13,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 100,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-28T18:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 320,
+        "kph": 7
+      },
+      "wind_aloft": {
+        "dir_deg": 316,
+        "kph": 11
+      },
+      "shear": "light",
+      "thermal_height_m": 1900,
+      "thermal_quality_pct": 100,
+      "updraft_ms": 2.0,
+      "temp_ground_c": 30,
+      "temp_air_c": 18.9,
+      "verdict_pg": "ok",
+      "verdict_hg": "ok",
+      "reasons": [
+        "Wind 10 kph is in the green band.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Decent thermals and no problems."
+      ],
+      "reasons_hg": [
+        "Wind 10 kph is in the green band.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Decent thermals and no problems."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 0,
+      "gust_kph": 4,
+      "wind_launch": {
+        "dir_deg": 316,
+        "kph": 10
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-26T00:00:00Z",
+      "gust_launch_kph": 15,
+      "gust_aloft_kph": 14,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 100,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-29T10:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 8,
+        "kph": 8
+      },
+      "wind_aloft": {
+        "dir_deg": 4,
+        "kph": 27
+      },
+      "shear": "strong",
+      "thermal_height_m": 1254,
+      "thermal_quality_pct": 60,
+      "updraft_ms": 2.0,
+      "temp_ground_c": 28,
+      "temp_air_c": 23.9,
+      "verdict_pg": "bad",
+      "verdict_hg": "bad",
+      "reasons": [
+        "Aloft: Wind 27 kph is at or above 23 kph: likely unsuitable for flying.",
+        "Wind from the N is inside the green sector."
+      ],
+      "reasons_hg": [
+        "Aloft: Wind 27 kph is above 23 kph: may not suit novice pilots.",
+        "Wind from the N is inside the green sector."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 0,
+      "gust_kph": 21,
+      "wind_launch": {
+        "dir_deg": 10,
+        "kph": 13
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-25T12:00:00Z",
+      "gust_launch_kph": 21,
+      "gust_aloft_kph": 34,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 99,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-29T11:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 3,
+        "kph": 9
+      },
+      "wind_aloft": {
+        "dir_deg": 354,
+        "kph": 28
+      },
+      "shear": "strong",
+      "thermal_height_m": 1497,
+      "thermal_quality_pct": 60,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 30,
+      "temp_air_c": 23.1,
+      "verdict_pg": "bad",
+      "verdict_hg": "bad",
+      "reasons": [
+        "Aloft: Wind 28 kph is at or above 23 kph: likely unsuitable for flying.",
+        "Wind from the N is inside the green sector."
+      ],
+      "reasons_hg": [
+        "Aloft: Wind 28 kph is above 23 kph: may not suit novice pilots.",
+        "Wind from the N is inside the green sector."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 0,
+      "gust_kph": 25,
+      "wind_launch": {
+        "dir_deg": 2,
+        "kph": 16
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-25T12:00:00Z",
+      "gust_launch_kph": 25,
+      "gust_aloft_kph": 35,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 100,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-29T12:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 357,
+        "kph": 12
+      },
+      "wind_aloft": {
+        "dir_deg": 348,
+        "kph": 30
+      },
+      "shear": "strong",
+      "thermal_height_m": 2703,
+      "thermal_quality_pct": 60,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 31,
+      "temp_air_c": 12.3,
+      "verdict_pg": "bad",
+      "verdict_hg": "bad",
+      "reasons": [
+        "Aloft: Wind 30 kph is at or above 23 kph: likely unsuitable for flying.",
+        "Wind from the N is inside the green sector.",
+        "Gusts to 32 kph: rough air likely."
+      ],
+      "reasons_hg": [
+        "Aloft: Wind 30 kph is above 23 kph: may not suit novice pilots.",
+        "Wind from the N is inside the green sector.",
+        "Gusts to 32 kph: rough air likely."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 10,
+      "gust_kph": 25,
+      "wind_launch": {
+        "dir_deg": 356,
+        "kph": 21
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-25T12:00:00Z",
+      "gust_launch_kph": 32,
+      "gust_aloft_kph": 37,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 100,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-29T13:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 355,
+        "kph": 12
+      },
+      "wind_aloft": {
+        "dir_deg": 349,
+        "kph": 35
+      },
+      "shear": "strong",
+      "thermal_height_m": 3198,
+      "thermal_quality_pct": 40,
+      "updraft_ms": 4.0,
+      "temp_ground_c": 32,
+      "temp_air_c": 8.4,
+      "verdict_pg": "bad",
+      "verdict_hg": "bad",
+      "reasons": [
+        "Aloft: Wind 35 kph is at or above 23 kph: likely unsuitable for flying.",
+        "Wind from the N is inside the green sector.",
+        "Gusts to 34 kph: likely unsuitable for flying."
+      ],
+      "reasons_hg": [
+        "Aloft: Wind 35 kph is at or above 32 kph: likely unsuitable for flying.",
+        "Wind from the N is inside the green sector.",
+        "Gusts to 34 kph: rough air likely."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 13,
+      "gust_kph": 27,
+      "wind_launch": {
+        "dir_deg": 354,
+        "kph": 22
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-25T12:00:00Z",
+      "gust_launch_kph": 34,
+      "gust_aloft_kph": 44,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 99,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-29T14:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 347,
+        "kph": 12
+      },
+      "wind_aloft": {
+        "dir_deg": 338,
+        "kph": 38
+      },
+      "shear": "strong",
+      "thermal_height_m": 3366,
+      "thermal_quality_pct": 30,
+      "updraft_ms": 4.0,
+      "temp_ground_c": 33,
+      "temp_air_c": 8.1,
+      "verdict_pg": "bad",
+      "verdict_hg": "bad",
+      "reasons": [
+        "Wind 24 kph is at or above 23 kph: likely unsuitable for flying.",
+        "Wind from the NNW is inside the green sector.",
+        "Gusts to 37 kph: likely unsuitable for flying.",
+        "Gusts to 48 kph at thermal height: rough air aloft."
+      ],
+      "reasons_hg": [
+        "Aloft: Wind 38 kph is at or above 32 kph: likely unsuitable for flying.",
+        "Wind from the NNW is inside the green sector.",
+        "Gusts to 37 kph: rough air likely."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 36,
+      "gust_kph": 29,
+      "wind_launch": {
+        "dir_deg": 344,
+        "kph": 24
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-25T12:00:00Z",
+      "gust_launch_kph": 37,
+      "gust_aloft_kph": 48,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 94,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-29T15:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 354,
+        "kph": 12
+      },
+      "wind_aloft": {
+        "dir_deg": 339,
+        "kph": 38
+      },
+      "shear": "strong",
+      "thermal_height_m": 3494,
+      "thermal_quality_pct": 30,
+      "updraft_ms": 4.0,
+      "temp_ground_c": 34,
+      "temp_air_c": 7.6,
+      "verdict_pg": "bad",
+      "verdict_hg": "bad",
+      "reasons": [
+        "Aloft: Wind 38 kph is at or above 23 kph: likely unsuitable for flying.",
+        "Wind from the NNW is inside the green sector.",
+        "Gusts to 34 kph: likely unsuitable for flying.",
+        "Gusts to 48 kph at thermal height: rough air aloft."
+      ],
+      "reasons_hg": [
+        "Aloft: Wind 38 kph is at or above 32 kph: likely unsuitable for flying.",
+        "Wind from the NNW is inside the green sector.",
+        "Gusts to 34 kph: rough air likely."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 65,
+      "gust_kph": 34,
+      "wind_launch": {
+        "dir_deg": 349,
+        "kph": 19
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-25T12:00:00Z",
+      "gust_launch_kph": 34,
+      "gust_aloft_kph": 48,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 94,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-29T16:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 353,
+        "kph": 13
+      },
+      "wind_aloft": {
+        "dir_deg": 339,
+        "kph": 41
+      },
+      "shear": "strong",
+      "thermal_height_m": 3803,
+      "thermal_quality_pct": 30,
+      "updraft_ms": 4.0,
+      "temp_ground_c": 35,
+      "temp_air_c": 5.2,
+      "verdict_pg": "bad",
+      "verdict_hg": "bad",
+      "reasons": [
+        "Aloft: Wind 41 kph is at or above 23 kph: likely unsuitable for flying.",
+        "Wind from the NNW is inside the green sector.",
+        "Gusts to 37 kph: likely unsuitable for flying.",
+        "Gusts to 52 kph at thermal height: rough air aloft."
+      ],
+      "reasons_hg": [
+        "Aloft: Wind 41 kph is at or above 32 kph: likely unsuitable for flying.",
+        "Wind from the NNW is inside the green sector.",
+        "Gusts to 37 kph: rough air likely."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 76,
+      "gust_kph": 37,
+      "wind_launch": {
+        "dir_deg": 348,
+        "kph": 21
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-25T12:00:00Z",
+      "gust_launch_kph": 37,
+      "gust_aloft_kph": 52,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 88,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-29T17:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 355,
+        "kph": 14
+      },
+      "wind_aloft": {
+        "dir_deg": 341,
+        "kph": 45
+      },
+      "shear": "strong",
+      "thermal_height_m": 3701,
+      "thermal_quality_pct": 10,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 35,
+      "temp_air_c": 6.5,
+      "verdict_pg": "bad",
+      "verdict_hg": "bad",
+      "reasons": [
+        "Aloft: Wind 45 kph is at or above 23 kph: likely unsuitable for flying.",
+        "Wind from the N is inside the green sector.",
+        "Gusts to 41 kph: likely unsuitable for flying.",
+        "Gusts to 56 kph at thermal height: violent air aloft.",
+        "Some cloud shading (51% of the possible sun): thermals are a little weaker."
+      ],
+      "reasons_hg": [
+        "Aloft: Wind 45 kph is at or above 32 kph: likely unsuitable for flying.",
+        "Wind from the N is inside the green sector.",
+        "Gusts to 41 kph: rough air likely.",
+        "Gusts to 56 kph at thermal height: rough air aloft.",
+        "Some cloud shading (51% of the possible sun): thermals are a little weaker."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 122,
+      "gust_kph": 41,
+      "wind_launch": {
+        "dir_deg": 350,
+        "kph": 22
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-25T12:00:00Z",
+      "gust_launch_kph": 41,
+      "gust_aloft_kph": 56,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 51,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-29T18:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 3,
+        "kph": 12
+      },
+      "wind_aloft": {
+        "dir_deg": 344,
+        "kph": 44
+      },
+      "shear": "strong",
+      "thermal_height_m": 2987,
+      "thermal_quality_pct": 10,
+      "updraft_ms": 2.0,
+      "temp_ground_c": 34,
+      "temp_air_c": 12.4,
+      "verdict_pg": "bad",
+      "verdict_hg": "bad",
+      "reasons": [
+        "Aloft: Wind 44 kph is at or above 23 kph: likely unsuitable for flying.",
+        "Wind from the N is inside the green sector.",
+        "Gusts to 37 kph: likely unsuitable for flying.",
+        "Gusts to 54 kph at thermal height: rough air aloft.",
+        "Some cloud shading (52% of the possible sun): thermals are a little weaker."
+      ],
+      "reasons_hg": [
+        "Aloft: Wind 44 kph is at or above 32 kph: likely unsuitable for flying.",
+        "Wind from the N is inside the green sector.",
+        "Gusts to 37 kph: rough air likely.",
+        "Gusts to 54 kph at thermal height: rough air aloft.",
+        "Some cloud shading (52% of the possible sun): thermals are a little weaker."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 135,
+      "gust_kph": 37,
+      "wind_launch": {
+        "dir_deg": 356,
+        "kph": 20
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-25T12:00:00Z",
+      "gust_launch_kph": 37,
+      "gust_aloft_kph": 54,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 52,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-30T10:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 323,
+        "kph": 10
+      },
+      "wind_aloft": {
+        "dir_deg": 317,
+        "kph": 18
+      },
+      "shear": "moderate",
+      "thermal_height_m": 939,
+      "thermal_quality_pct": 80,
+      "updraft_ms": 2.0,
+      "temp_ground_c": 20,
+      "temp_air_c": 18.8,
+      "verdict_pg": "ok",
+      "verdict_hg": "ok",
+      "reasons": [
+        "Wind 12 kph is in the green band.",
+        "Wind from the NW is inside the green sector.",
+        "Decent thermals and no problems."
+      ],
+      "reasons_hg": [
+        "Wind 12 kph is in the green band.",
+        "Wind from the NW is inside the green sector.",
+        "Decent thermals and no problems."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 0,
+      "gust_kph": 17,
+      "wind_launch": {
+        "dir_deg": 321,
+        "kph": 12
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-25T06:00:00Z",
+      "gust_launch_kph": 18,
+      "gust_aloft_kph": 23,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 100,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-30T11:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 327,
+        "kph": 10
+      },
+      "wind_aloft": {
+        "dir_deg": 310,
+        "kph": 20
+      },
+      "shear": "moderate",
+      "thermal_height_m": 1139,
+      "thermal_quality_pct": 80,
+      "updraft_ms": 2.0,
+      "temp_ground_c": 21,
+      "temp_air_c": 17.9,
+      "verdict_pg": "bad",
+      "verdict_hg": "ok",
+      "reasons": [
+        "Aloft: Wind 20 kph is above 19 kph: may not suit novice pilots.",
+        "Wind from the NW is inside the green sector."
+      ],
+      "reasons_hg": [
+        "Wind 13 kph is in the green band.",
+        "Wind from the NW is inside the green sector.",
+        "Decent thermals and no problems."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 0,
+      "gust_kph": 19,
+      "wind_launch": {
+        "dir_deg": 322,
+        "kph": 13
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-25T06:00:00Z",
+      "gust_launch_kph": 19,
+      "gust_aloft_kph": 25,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 99,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-30T12:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 331,
+        "kph": 10
+      },
+      "wind_aloft": {
+        "dir_deg": 310,
+        "kph": 21
+      },
+      "shear": "moderate",
+      "thermal_height_m": 1394,
+      "thermal_quality_pct": 80,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 23,
+      "temp_air_c": 16.8,
+      "verdict_pg": "bad",
+      "verdict_hg": "good",
+      "reasons": [
+        "Aloft: Wind 21 kph is above 19 kph: may not suit novice pilots.",
+        "Wind from the NW is inside the green sector."
+      ],
+      "reasons_hg": [
+        "Wind 14 kph is in the green band.",
+        "Wind from the NW is inside the green sector.",
+        "Good, workable thermals and no problems: a time to go flying."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 0,
+      "gust_kph": 21,
+      "wind_launch": {
+        "dir_deg": 325,
+        "kph": 14
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-25T06:00:00Z",
+      "gust_launch_kph": 21,
+      "gust_aloft_kph": 26,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 98,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-30T13:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 322,
+        "kph": 11
+      },
+      "wind_aloft": {
+        "dir_deg": 303,
+        "kph": 23
+      },
+      "shear": "moderate",
+      "thermal_height_m": 1576,
+      "thermal_quality_pct": 70,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 24,
+      "temp_air_c": 16.0,
+      "verdict_pg": "bad",
+      "verdict_hg": "bad",
+      "reasons": [
+        "Aloft: Wind 23 kph is at or above 23 kph: likely unsuitable for flying.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown."
+      ],
+      "reasons_hg": [
+        "Aloft: Wind 23 kph is above 23 kph: may not suit novice pilots.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 0,
+      "gust_kph": 23,
+      "wind_launch": {
+        "dir_deg": 315,
+        "kph": 15
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-25T06:00:00Z",
+      "gust_launch_kph": 23,
+      "gust_aloft_kph": 29,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 87,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-30T14:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 312,
+        "kph": 11
+      },
+      "wind_aloft": {
+        "dir_deg": 294,
+        "kph": 25
+      },
+      "shear": "moderate",
+      "thermal_height_m": 1703,
+      "thermal_quality_pct": 70,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 24,
+      "temp_air_c": 15.2,
+      "verdict_pg": "bad",
+      "verdict_hg": "bad",
+      "reasons": [
+        "Aloft: Wind 25 kph is at or above 23 kph: likely unsuitable for flying.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown."
+      ],
+      "reasons_hg": [
+        "Aloft: Wind 25 kph is above 23 kph: may not suit novice pilots.",
+        "Wind from the NW is marginally crossed (just outside the green sector): noted, but it can still be flown."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 0,
+      "gust_kph": 24,
+      "wind_launch": {
+        "dir_deg": 305,
+        "kph": 16
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-25T06:00:00Z",
+      "gust_launch_kph": 24,
+      "gust_aloft_kph": 31,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 94,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-30T15:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 303,
+        "kph": 13
+      },
+      "wind_aloft": {
+        "dir_deg": 288,
+        "kph": 30
+      },
+      "shear": "strong",
+      "thermal_height_m": 1781,
+      "thermal_quality_pct": 50,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 24,
+      "temp_air_c": 14.5,
+      "verdict_pg": "bad",
+      "verdict_hg": "bad",
+      "reasons": [
+        "Aloft: Wind 30 kph is at or above 23 kph: likely unsuitable for flying.",
+        "Wind from the WNW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Gusts to 29 kph: rough air likely."
+      ],
+      "reasons_hg": [
+        "Aloft: Wind 30 kph is above 23 kph: may not suit novice pilots.",
+        "Wind from the WNW is marginally crossed (just outside the green sector): noted, but it can still be flown."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 0,
+      "gust_kph": 23,
+      "wind_launch": {
+        "dir_deg": 297,
+        "kph": 19
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-25T06:00:00Z",
+      "gust_launch_kph": 29,
+      "gust_aloft_kph": 38,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 99,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-30T16:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 302,
+        "kph": 13
+      },
+      "wind_aloft": {
+        "dir_deg": 290,
+        "kph": 32
+      },
+      "shear": "strong",
+      "thermal_height_m": 1858,
+      "thermal_quality_pct": 50,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 24,
+      "temp_air_c": 13.5,
+      "verdict_pg": "bad",
+      "verdict_hg": "bad",
+      "reasons": [
+        "Aloft: Wind 32 kph is at or above 23 kph: likely unsuitable for flying.",
+        "Wind from the WNW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Gusts to 30 kph: rough air likely."
+      ],
+      "reasons_hg": [
+        "Aloft: Wind 32 kph is at or above 32 kph: likely unsuitable for flying.",
+        "Wind from the WNW is marginally crossed (just outside the green sector): noted, but it can still be flown.",
+        "Gusts to 30 kph: rough air likely."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 0,
+      "gust_kph": 22,
+      "wind_launch": {
+        "dir_deg": 297,
+        "kph": 20
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-25T06:00:00Z",
+      "gust_launch_kph": 30,
+      "gust_aloft_kph": 40,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 99,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-30T17:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 294,
+        "kph": 13
+      },
+      "wind_aloft": {
+        "dir_deg": 287,
+        "kph": 33
+      },
+      "shear": "strong",
+      "thermal_height_m": 1855,
+      "thermal_quality_pct": 50,
+      "updraft_ms": 3.0,
+      "temp_ground_c": 23,
+      "temp_air_c": 13.0,
+      "verdict_pg": "bad",
+      "verdict_hg": "bad",
+      "reasons": [
+        "Aloft: Wind 33 kph is at or above 23 kph: likely unsuitable for flying.",
+        "Strong wind from the WNW is well outside the green sector.",
+        "Gusts to 31 kph: rough air likely."
+      ],
+      "reasons_hg": [
+        "Aloft: Wind 33 kph is at or above 32 kph: likely unsuitable for flying.",
+        "Wind from the WNW is outside the green sector.",
+        "Gusts to 31 kph: rough air likely."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 0,
+      "gust_kph": 21,
+      "wind_launch": {
+        "dir_deg": 289,
+        "kph": 21
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-25T06:00:00Z",
+      "gust_launch_kph": 31,
+      "gust_aloft_kph": 41,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 96,
+      "sun_source": "gfs"
+    },
+    {
+      "start": "2026-12-30T18:00:00+11:00",
+      "wind_ground": {
+        "dir_deg": 252,
+        "kph": 14
+      },
+      "wind_aloft": {
+        "dir_deg": 259,
+        "kph": 26
+      },
+      "shear": "moderate",
+      "thermal_height_m": 1748,
+      "thermal_quality_pct": 70,
+      "updraft_ms": 2.0,
+      "temp_ground_c": 21,
+      "temp_air_c": 12.2,
+      "verdict_pg": "bad",
+      "verdict_hg": "bad",
+      "reasons": [
+        "Aloft: Wind 26 kph is at or above 23 kph: likely unsuitable for flying.",
+        "Strong wind from the WSW is well outside the green sector.",
+        "Gusts to 31 kph: rough air likely."
+      ],
+      "reasons_hg": [
+        "Aloft: Wind 26 kph is above 23 kph: may not suit novice pilots.",
+        "Wind from the WSW is outside the green sector.",
+        "Gusts to 31 kph: rough air likely."
+      ],
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 2,
+      "gust_kph": 15,
+      "wind_launch": {
+        "dir_deg": 251,
+        "kph": 21
+      },
+      "thermal_source": "ausrasp",
+      "thermal_run": "2026-12-25T06:00:00Z",
+      "gust_launch_kph": 31,
+      "gust_aloft_kph": 32,
+      "wind_ausrasp_kph": null,
+      "wind_top_kph": null,
+      "sun_pct": 95,
+      "sun_source": "gfs"
+    }
+  ],
+  "outlook": [
+    {
+      "date": "2026-12-31",
+      "wind": {
+        "dir_deg": 356,
+        "kph": 10
+      },
+      "verdict": "ok",
+      "confidence": "low",
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 4,
+      "verdict_hg": "ok",
+      "thermal_source": "ausrasp"
+    },
+    {
+      "date": "2027-01-01",
+      "wind": {
+        "dir_deg": 142,
+        "kph": 8
+      },
+      "verdict": "poor",
+      "confidence": "low",
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 40,
+      "verdict_hg": "poor",
+      "thermal_source": "ausrasp"
+    },
+    {
+      "date": "2027-01-02",
+      "wind": {
+        "dir_deg": 307,
+        "kph": 10
+      },
+      "verdict": "good",
+      "confidence": "low",
+      "rain_mm_h": 0.0,
+      "cape_j_kg": 4,
+      "verdict_hg": "good",
+      "thermal_source": "gfs"
+    }
+  ],
+  "schema": 4
+}
